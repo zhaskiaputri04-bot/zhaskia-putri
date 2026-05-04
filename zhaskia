@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Adam Love Zhaskia</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin: 10px;
+      transition: all 0.3s ease;
+      font-size: 18px;
+    }
+
+    #yes {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    #no {
+      background-color: #f44336;
+      color: white;
+    }
+
+    #hasil {
+      margin-top: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>Adam love Zhaskia?</h1>
+  <button id="yes">Yes</button>
+  <button id="no">No</button>
+  <div id="hasil"></div>
+</div>
+
+<script>
+  let yesBtn = document.getElementById("yes");
+  let noBtn = document.getElementById("no");
+  let hasil = document.getElementById("hasil");
+
+  let yesSize = 18;
+  let noSize = 18;
+
+  noBtn.addEventListener("click", function() {
+    // tombol No mengecil
+    noSize -= 2;
+    if (noSize < 8) noSize = 8;
+    noBtn.style.fontSize = noSize + "px";
+
+    // tombol Yes membesar
+    yesSize += 4;
+    yesBtn.style.fontSize = yesSize + "px";
+  });
+
+  yesBtn.addEventListener("click", function() {
+    hasil.innerHTML = "❤️ Yess! Adam love Zhaskia ❤️";
+  });
+</script>
+
+</body>
+</html>
